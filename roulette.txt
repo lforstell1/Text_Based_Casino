@@ -1,0 +1,13 @@
+In Roulette, there are 38 spaces (0, 00, 1-36) for the ball to land on
+
+Choose a bet: minimal bet is 100 chips and increases by 50 to a max of 700
+
+There are a variety of bets to make, with different payouts for each
+	Single number (35 to 1)
+	First, second, or third dozen numbers (13 to 1)
+	First, second or third column numbers (13 to 1)
+	First or last eighteen numbers (2 to 1)
+	Even or odd numbers (2 to 1)
+
+Ex: bets 150 chips on last eighteen numbers
+=450 chip payout

@@ -1,0 +1,26 @@
+Object of Game:
+    The object of the game is to match two or three of the same symbols together
+
+Slot Symbols:
+    There will be 6 symbols.
+    Bell
+    Cherry
+    Star
+    Lemon
+    Orange
+    Diamond
+
+How To Start :
+    You start with an initial bet.
+    Once you bet you will be asked to push the button to start
+
+Payouts :
+    💎 💎 💎 = $500
+    🍒 🍒 🍒 or 🍒 🍒 🔔 = $100
+    🔔 🔔 🔔 or 🔔 🔔 ⭐️ = $50
+    🍋 🍋 🍋 or 🍋 🍋 ⭐️ = $20
+    🍊 🍊 🍊 = $10
+    🍊 🍊 = $5
+    🍊 = $2"
+    
+    The payouts will be multiplied by your bet
